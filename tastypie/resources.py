@@ -501,11 +501,9 @@ class Resource(six.with_metaclass(DeclarativeMetaclass)):
 
         # All clear. Process the request.
         request = convert_post_to_put(request)
-        self.log_throttled_access(request)
-        response = method(request, **kwargs)
-
         # Add the throttled request.
         self.log_throttled_access(request)
+        response = method(request, **kwargs)
 
         # If what comes back isn't a ``HttpResponse``, assume that the
         # request was accepted and that some action occurred. This also
