@@ -7,10 +7,6 @@ copied to the release notes for the next release.
 Major changes
 -------------
 
-* Dropped support for Django 1.8 (EOL).
-* Compatability fixes for upstream changes, most notably the removal of QUERY_TERMS.
+* Drop support for Django 2.2
+* Add support (in development) for Django 4.2
 
-Bugfixes
---------
-
-* Example Bugfix (Closes #PR_Number)
